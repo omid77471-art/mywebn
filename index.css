@@ -1,0 +1,138 @@
+:root {
+    --colorMain: #a51f4b;
+    --black: rgb(145, 56, 99);
+    --bg: #fca8e3;
+    --textColor: #0a0a0a;
+    --border: 1px solid #fffdfdb9;
+  }
+  .container{
+
+    width: 100%;
+    padding: 2vw;
+  }
+  @media(max-width: 768px){
+    .menu{
+      display: none;
+    }
+    .mobile-menu{
+      display: block;
+    }
+    .wrapper{
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+    img{
+
+      max-width: 100%;
+      height: auto;
+    }
+  }
+  
+  * {
+    font-family: "Dana";
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    transition: all 0.2s linear;
+  }
+  
+  html {
+    font-size: 62.5%; /*10 px*/
+    overflow-x: hidden;
+    scroll-padding-top: 9rem;
+    scroll-behavior: smooth;
+  }
+  
+  .split {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  
+  .header .navbar a {
+    margin: 0 1rem;
+    font-size: 2rem;
+    color: var(--textColor);
+  }
+  .header .navbar a:hover {
+    color: var(--colorMain);
+    border-bottom: 0.1rem solid var(--colorMain);
+    padding-bottom: 0.5rem;
+  }
+  .header .icons {
+    color: var(--textColor);
+    cursor: pointer;
+    font-size: 2rem;
+    margin-left: 2rem;
+  }
+  .header .icons i {
+    padding-left: 1rem;
+  }
+  .header .icons i:hover {
+    color: var(--colorMain);
+  }
+  #menu-btn {
+    display: none;
+  }
+  .header .search-form {
+    position: absolute;
+    top: 115%;
+    left: 7%;
+    width: 50rem;
+    height: 5rem;
+    display: flex;
+    align-items: center;
+    transform: scaleY(0);
+    transform-origin: top;
+  }
+  .header .search-form.active {
+    transform: scaleY(1);
+  }
+  
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.product-card {
+  background: rgb(255, 223, 250);
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+.product-card:hover {
+  transform: translateY(-5px);
+}
+.product-card img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+.product-card h2 {
+  font-size: 1.2rem;
+  margin: 10px 0 5px;
+}
+.product-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+button{
+
+  background-color: plum;
+  color: #0a0a0a;
+  border: none;
+  padding:10px 20px ;
+  border-radius: 12px ;
+  font-size: 16px;
+  cursor: pointer;
+
+
+}
+
+  
